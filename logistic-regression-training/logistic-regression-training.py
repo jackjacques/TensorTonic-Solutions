@@ -15,12 +15,12 @@ def train_logistic_regression(X: np.ndarray, y: np.ndarray, lr: float = 0.1, ste
     y = np.asarray(y, dtype = float)
     w = np.zeros(X.shape[1])
     b = 0.0
-    p = _sigmoid(X @ w + b)
     for s in range(steps):
         p = _sigmoid(X @ w + b)
-        dL = 1/len(X) * X.T @(p-y)
-        w -= lr*dL
-        db = np.mean(p-y)
+        r = p - y
+        dL = 1/len(X) * X.T @ r
+        w -= lr * dL
+        db = np.mean(r)
         b -= lr * db
     return (w, float(b))
     
