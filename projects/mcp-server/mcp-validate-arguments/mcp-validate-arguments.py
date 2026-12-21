@@ -7,6 +7,10 @@ def validate_tool_arguments(arguments: dict, input_schema: dict) -> dict:
     missing = []
     unknown = []
     invalid_types = []
+    if input_schema["required"] == None:
+        required = []
+    if input_schema["properties"] == None:
+        input_schema["properties"]={}
     required = input_schema.get("required")
     for i in required:
         if not i in arguments : 
