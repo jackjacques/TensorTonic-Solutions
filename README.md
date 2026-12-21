@@ -49,6 +49,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Implement Swish Activation | Apply the Swish activation element-wise in NumPy by multiplying each input by its sigmoid, computed without overflow. | https://www.tensortonic.com/problems/swish-activation |
 | Value Iteration Step | Perform one Bellman optimality update across states and actions for a tabular Markov decision process. | https://www.tensortonic.com/problems/value-iteration-step |
 | Build an MCP Tool Descriptor |  | https://www.tensortonic.com/projects/mcp-server/mcp-build-tool |
+| Validate Tool Arguments |  | https://www.tensortonic.com/projects/mcp-server/mcp-validate-arguments |
 | Build an MCP Request |  | https://www.tensortonic.com/projects/mcp-server/mcp-validate-request |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/jacques_angleys)
