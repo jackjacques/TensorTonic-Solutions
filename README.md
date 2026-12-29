@@ -50,6 +50,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | [Value Iteration Step](https://www.tensortonic.com/problems/value-iteration-step?utm_source=github&utm_medium=community&utm_campaign=solutions) | Perform one Bellman optimality update across states and actions for a tabular Markov decision process. |
 | [Build an MCP Tool Descriptor](https://www.tensortonic.com/projects/mcp-server/mcp-build-tool?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 | [Dispatch an MCP Tool Call](https://www.tensortonic.com/projects/mcp-server/mcp-dispatch-tool?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
+| [Read an MCP Resource](https://www.tensortonic.com/projects/mcp-server/mcp-read-resource?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 | [Validate Tool Arguments](https://www.tensortonic.com/projects/mcp-server/mcp-validate-arguments?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 | [Build an MCP Request](https://www.tensortonic.com/projects/mcp-server/mcp-validate-request?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 
