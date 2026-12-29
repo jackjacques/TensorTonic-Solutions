@@ -53,6 +53,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | [Read an MCP Resource](https://www.tensortonic.com/projects/mcp-server/mcp-read-resource?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 | [Validate Tool Arguments](https://www.tensortonic.com/projects/mcp-server/mcp-validate-arguments?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 | [Build an MCP Request](https://www.tensortonic.com/projects/mcp-server/mcp-validate-request?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
+| [Merge the Most Frequent Pair](https://www.tensortonic.com/projects/tiny-gpt/gpt-bpe-merge-step?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/jacques_angleys?utm_source=github&utm_medium=community&utm_campaign=solutions)
 <!-- tensortonic:end -->
