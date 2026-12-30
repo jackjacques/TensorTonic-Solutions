@@ -57,6 +57,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | [Causal Self-Attention with a Mask](https://www.tensortonic.com/projects/tiny-gpt/gpt-causal-attention?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 | [Multi-Head Causal Attention: Split and Merge](https://www.tensortonic.com/projects/tiny-gpt/gpt-multi-head-attention?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 | [Next-Token Cross-Entropy over a Batch](https://www.tensortonic.com/projects/tiny-gpt/gpt-next-token-loss?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
+| [Count the Parameters of a GPT](https://www.tensortonic.com/projects/tiny-gpt/gpt-parameter-count?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/jacques_angleys?utm_source=github&utm_medium=community&utm_campaign=solutions)
 <!-- tensortonic:end -->
